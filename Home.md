@@ -1,1 +1,1 @@
-Welcome to the testing02 wiki!
+Welcome to the mighty Musical Spoon site.
