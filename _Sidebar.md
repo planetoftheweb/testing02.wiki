@@ -1,1 +1,0 @@
-This is the official site for the Musical thingie
